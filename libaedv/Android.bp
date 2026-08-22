@@ -5,3 +5,9 @@ cc_library_shared {
         "aee.c",
     ],
 }
+
+cc_library_shared {
+    name: "libladder",
+    vendor: true,
+    srcs: ["libladder.cpp"],
+}
